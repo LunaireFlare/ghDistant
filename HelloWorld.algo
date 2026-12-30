@@ -2,7 +2,7 @@ Algo HelloWorld {
   fonction principale {
     // Création de la fenêtre
     Créer une fenêtre de titre 'Hello world'
-    Mettre la dimension à 200, 200
+    Mettre la dimension à 250, 250
     Configurer la fenêtre sur 'exitOnClose'
 
     // Création du label de texte
