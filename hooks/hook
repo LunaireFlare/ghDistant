@@ -1,0 +1,19 @@
+#!/bin/bash
+
+FILENAME=commitInfo
+CURRENTDATE=`date +%d.%m.%Y-%H:%M:%S`
+DIRNAME=suivi
+
+read -p "Créer le fichier de vérification du commit (y/[n]) ?" yn < /dev/tty
+yn=${yn:n}
+
+case $yn in
+	[Yy]* )
+		mkdir -p $DIRNAME
+		echo "commit vérifié le $CURRENTDATE" > $DIRNAME/$FILENAME.txt
+		git add $DIRNAME/$FILENAME.txt
+		exit 0;;
+	[Nn]* )
+		exit 0;;
+esac
+exit 0
