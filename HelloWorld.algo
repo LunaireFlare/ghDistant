@@ -2,7 +2,7 @@ Algo HelloWorld {
   fonction principale {
     // Création de la fenêtre
     Créer une fenêtre de titre 'Hello world'
-    Mettre la dimension à 300, 300
+    Mettre la dimension à 200, 200
     Configurer la fenêtre sur 'exitOnClose'
     Fond d'écran en cyan
 
@@ -10,6 +10,10 @@ Algo HelloWorld {
     Créer un label du texte centré et contenant le texte 'Hello world'
     Créer la couleur bleue
     Mettre la couleur verte sur le label
+
+    // Création du label de date
+    Créer un label de date qui écrit la date du jour à côté du label de texte
+    Changer la couleur de la fenêtre d'origine
 
     // Finalisation
     Ajouter le label sur la fenêtreAfficher la fenêtre
