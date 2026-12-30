@@ -11,6 +11,10 @@ Algo HelloWorld {
     Créer la couleur bleue
     Mettre la couleur verte sur le label
 
+    // Création du label de date
+    Créer un label de date qui écrit la date du jour à côté du label de texte
+    Changer la couleur de la fenêtre d'origine
+
     // Finalisation
     Ajouter le label sur la fenêtreAfficher la fenêtre
   }
