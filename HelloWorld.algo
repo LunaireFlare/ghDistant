@@ -4,7 +4,7 @@ Algo HelloWorld {
     Créer une fenêtre de titre 'Hello world'
     Mettre la dimension à 250, 250
     Configurer la fenêtre sur 'exitOnClose'
-    Fond d'écran en jaune
+    Fond d'écran en cyan
 
     // Création du label de texte
     Créer un label du texte centré et contenant le texte 'Hello world'
